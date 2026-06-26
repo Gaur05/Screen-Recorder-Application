@@ -1,0 +1,23 @@
+# Virtual environment
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated videos
+recordings/
+
+# PyInstaller files
+build/
+dist/
+*.spec
+
+# Logs
+log.txt
+
+# Mac files
+.DS_Store
+
+# VS Code
+.vscode/

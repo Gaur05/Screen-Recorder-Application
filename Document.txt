@@ -1,0 +1,49 @@
+Screen_Record (Parent folder)
+
+recordings folder (storing the video files)
+myenv (virtual environment)
+
+
+Python files - 
+1. recorder.py (backend engine logic)
+2. ui.py (UI and running logic and split_duration, fps values) (main file to run the application)
+3. db.py (Database code)
+4. utils.py (Necessary code)
+5. main.py (Just for testing)
+6. recorder_Backup.py (For own understanding of the code)
+
+
+
+Steps to run the application from the code :- 
+1. Go to the current working directory 
+    cd /path/to/your/project  // Use your working directory (terminal command to chk the current working directory- pwd)
+2. activate the virtual environment (myenv)
+    source myenv/bin/activate // Command to activate the virtual env
+3. Run the ui.py file in the terminal (recorder.py is the logic file, NO need to run that file)
+
+
+
+
+DB details
+Db name - screen_record
+Db tables - recordings
+Pass - qwer1234
+Username - postgres
+host - localhost
+
+
+
+
+
+NOW what is happening in the application
+
+1. UI comes with start and stop button
+2. Start the recording, the video will start to record and getting saved in the recordings folder in 30 seconds chunks. (After every 30 seconds new file will be created).
+3. Generating the metadata from the video
+4. Saving the video path and metadata in the DB
+
+
+
+
+To open the app by build
+Go to dist folder there is ui file double click it.
